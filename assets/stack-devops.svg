@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="787" height="68" viewBox="0 0 787 68" role="img" aria-label="Odoo.sh, AWS, Google Cloud, Docker, Kubernetes, GitHub Actions, GitLab CI, Linux">
+<rect x="0.5" y="0.5" width="91" height="29" rx="8" fill="#111a2e" stroke="#3b3550"/>
+<circle cx="14" cy="15.0" r="4" fill="#a06c92"/>
+<text x="26" y="19.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#e6e9f2">Odoo.sh</text>
+<rect x="100.5" y="0.5" width="60" height="29" rx="8" fill="#111a2e" stroke="#3b3550"/>
+<circle cx="114" cy="15.0" r="4" fill="#ff9900"/>
+<text x="126" y="19.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#e6e9f2">AWS</text>
+<rect x="169.5" y="0.5" width="130" height="29" rx="8" fill="#111a2e" stroke="#3b3550"/>
+<circle cx="183" cy="15.0" r="4" fill="#4285f4"/>
+<text x="195" y="19.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#e6e9f2">Google Cloud</text>
+<rect x="308.5" y="0.5" width="83" height="29" rx="8" fill="#111a2e" stroke="#3b3550"/>
+<circle cx="322" cy="15.0" r="4" fill="#2496ed"/>
+<text x="334" y="19.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#e6e9f2">Docker</text>
+<rect x="400.5" y="0.5" width="115" height="29" rx="8" fill="#111a2e" stroke="#3b3550"/>
+<circle cx="414" cy="15.0" r="4" fill="#5b8def"/>
+<text x="426" y="19.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#e6e9f2">Kubernetes</text>
+<rect x="524.5" y="0.5" width="146" height="29" rx="8" fill="#111a2e" stroke="#3b3550"/>
+<circle cx="538" cy="15.0" r="4" fill="#2088ff"/>
+<text x="550" y="19.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#e6e9f2">GitHub Actions</text>
+<rect x="679.5" y="0.5" width="107" height="29" rx="8" fill="#111a2e" stroke="#3b3550"/>
+<circle cx="693" cy="15.0" r="4" fill="#fc6d26"/>
+<text x="705" y="19.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#e6e9f2">GitLab CI</text>
+<rect x="0.5" y="38.5" width="75" height="29" rx="8" fill="#111a2e" stroke="#3b3550"/>
+<circle cx="14" cy="53.0" r="4" fill="#fcc624"/>
+<text x="26" y="57.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#e6e9f2">Linux</text>
+</svg>

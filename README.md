@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ebrahiem-abdellatef-105547102"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
-  <img src="https://img.shields.io/badge/Giza%2C%20Egypt-Remote%20worldwide-1f2937?style=for-the-badge" alt="Giza, Egypt — remote worldwide">
+  <a href="https://www.linkedin.com/in/ebrahiem-abdellatef-105547102"><img src="./assets/linkedin.svg" alt="LinkedIn — connect" height="30"></a>
+  <img src="./assets/location.svg" alt="Giza, Egypt — remote worldwide" height="30">
 </p>
 
 ## About
@@ -36,32 +36,15 @@ I design and ship production Odoo ERP systems. Over 8+ years I have worked acros
 
 **Core**
 
-![Odoo](https://img.shields.io/badge/Odoo%2010%E2%80%9319-714B67?style=flat-square&logo=odoo&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript%20%C2%B7%20OWL-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![XML](https://img.shields.io/badge/QWeb%20%C2%B7%20XML-E34F26?style=flat-square&logo=html5&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+<img src="./assets/stack-core.svg" alt="Odoo 10–19, Python, JavaScript and OWL, PostgreSQL, QWeb and XML, Django, FastAPI">
 
 **Cloud & DevOps**
 
-![Odoo.sh](https://img.shields.io/badge/Odoo.sh-714B67?style=flat-square&logo=odoo&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![GitLab CI](https://img.shields.io/badge/GitLab%20CI-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+<img src="./assets/stack-devops.svg" alt="Odoo.sh, AWS, Google Cloud, Docker, Kubernetes, GitHub Actions, GitLab CI, Linux">
 
 **AI**
 
-![Claude API](https://img.shields.io/badge/Claude%20API-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG%20pipelines-334155?style=flat-square)
-![MCP](https://img.shields.io/badge/Model%20Context%20Protocol-334155?style=flat-square)
+<img src="./assets/stack-ai.svg" alt="Claude API, OpenAI, LangChain, RAG pipelines, Model Context Protocol">
 
 ## Work with me
 

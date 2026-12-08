@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="819" height="30" viewBox="0 0 819 30" role="img" aria-label="Odoo 10–19, Python, JavaScript · OWL, PostgreSQL, QWeb · XML, Django, FastAPI">
+<rect x="0.5" y="0.5" width="115" height="29" rx="8" fill="#111a2e" stroke="#3b3550"/>
+<circle cx="14" cy="15.0" r="4" fill="#a06c92"/>
+<text x="26" y="19.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#e6e9f2">Odoo 10–19</text>
+<rect x="124.5" y="0.5" width="83" height="29" rx="8" fill="#111a2e" stroke="#3b3550"/>
+<circle cx="138" cy="15.0" r="4" fill="#4b8bbe"/>
+<text x="150" y="19.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#e6e9f2">Python</text>
+<rect x="216.5" y="0.5" width="162" height="29" rx="8" fill="#111a2e" stroke="#3b3550"/>
+<circle cx="230" cy="15.0" r="4" fill="#f7df1e"/>
+<text x="242" y="19.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#e6e9f2">JavaScript · OWL</text>
+<rect x="387.5" y="0.5" width="115" height="29" rx="8" fill="#111a2e" stroke="#3b3550"/>
+<circle cx="401" cy="15.0" r="4" fill="#5b8def"/>
+<text x="413" y="19.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#e6e9f2">PostgreSQL</text>
+<rect x="511.5" y="0.5" width="115" height="29" rx="8" fill="#111a2e" stroke="#3b3550"/>
+<circle cx="525" cy="15.0" r="4" fill="#e34f26"/>
+<text x="537" y="19.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#e6e9f2">QWeb · XML</text>
+<rect x="635.5" y="0.5" width="83" height="29" rx="8" fill="#111a2e" stroke="#3b3550"/>
+<circle cx="649" cy="15.0" r="4" fill="#44b78b"/>
+<text x="661" y="19.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#e6e9f2">Django</text>
+<rect x="727.5" y="0.5" width="91" height="29" rx="8" fill="#111a2e" stroke="#3b3550"/>
+<circle cx="741" cy="15.0" r="4" fill="#009688"/>
+<text x="753" y="19.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#e6e9f2">FastAPI</text>
+</svg>

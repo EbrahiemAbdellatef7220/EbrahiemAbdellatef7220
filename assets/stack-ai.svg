@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="689" height="30" viewBox="0 0 689 30" role="img" aria-label="Claude API, OpenAI, LangChain, RAG pipelines, Model Context Protocol">
+<rect x="0.5" y="0.5" width="115" height="29" rx="8" fill="#111a2e" stroke="#3b3550"/>
+<circle cx="14" cy="15.0" r="4" fill="#d97757"/>
+<text x="26" y="19.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#e6e9f2">Claude API</text>
+<rect x="124.5" y="0.5" width="83" height="29" rx="8" fill="#111a2e" stroke="#3b3550"/>
+<circle cx="138" cy="15.0" r="4" fill="#9b8cf0"/>
+<text x="150" y="19.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#e6e9f2">OpenAI</text>
+<rect x="216.5" y="0.5" width="107" height="29" rx="8" fill="#111a2e" stroke="#3b3550"/>
+<circle cx="230" cy="15.0" r="4" fill="#44b78b"/>
+<text x="242" y="19.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#e6e9f2">LangChain</text>
+<rect x="332.5" y="0.5" width="138" height="29" rx="8" fill="#111a2e" stroke="#3b3550"/>
+<circle cx="346" cy="15.0" r="4" fill="#94a3b8"/>
+<text x="358" y="19.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#e6e9f2">RAG pipelines</text>
+<rect x="479.5" y="0.5" width="209" height="29" rx="8" fill="#111a2e" stroke="#3b3550"/>
+<circle cx="493" cy="15.0" r="4" fill="#94a3b8"/>
+<text x="505" y="19.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#e6e9f2">Model Context Protocol</text>
+</svg>
